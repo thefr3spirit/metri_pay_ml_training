@@ -1,0 +1,99 @@
+« The new approach »
+→ Questions: (Research)
+
+Which maternal, obstetric, and delivery factors are associated with severe outcomes among women with primary PPH? } Predictors of severe PPH
+Can a simple clinical scoring system be developed to predict severe outcomes among patients with primary PPH? } Develop a clinical PPH Severity Risk Score
+Can ML models improve prediction of severe outcomes in primary PPH compared to traditional statistical models? } ML Model for severe PPH Predictions
+
+
+
+Why? [fits with PPH-only dataset, clinically relevant, easy to justify in literature]
+Methods! < Define severe PPH, Run logistic Regression >
+Predictors [Age, parity, G-age, L-duration, delivery-method, Birth weight, previous-complications]
+Outcome [Odds ratio of each factor; id of major factors drivers of severe bleeding]
+Contribution: help clinicians id patients likely to deteriorate once PPH occurs.
+Method! < Id significant predictors, Convert regression coefficients to risk points, create risk scoring
+By Risk factor: Parity≥4 : Score 2 || Score classification (low, moderate, high)
+Contribution: A simple triage tool usable in low-resource maternity wards.
+↑
+Method! < Compare models (1. Logistic Regression, 2. Decision Tree, 3. Random Forest)
+Predict: (severe PPH (Y/N) ⇒
+Evaluate [Accuracy, Precision, Recall, ROC-AUC]
+Contribution: Demonstrates AI-assisted risk stratification in obstetrics.
+
+
+Page 2 — Thursday, September 18 (Week 38, 261-104)
+Combined study design:
+" Predictors and ML-Based Risk stratifications of Severe PPH: A retrospective Study "
+
+Desc PPH cases
+ID predictors of severe PPH } full analytical pipeline.
+Dev a risk scoring tool
+Compare ML models for prediction.
+
+Workflow:
+
+Identify predictors of severe PPH
+→ What makes bleeding worse
+Build severity risk score
+→ simple clinical tool for quick use
+Test ML models
+→ See if AI predicts severe cases better
+
+⇒ The Dataset: 'No controls'
+— Allows: — Severity prediction
+— Risk stratification
+— Clinical decision tools
+— ML comparison.
+★ Valuable? Yes!
+— When PPH starts, time matters
+→ high risk: (prep blood immediately, call senior obstetrician, monitor aggressively)
+→ low risk: standard monitoring
+★ Use linear regression instead of logistic regression:
+?? Which factors influence magnitude of blood loss in primary PPH?
+Most studies classify PPH as mild or severe || haemorrhage severity actually
+exists on continuum. 500: mild, 900: moderate, 1500: severe; 2500: life-threatening.
+★ Expected discoveries:
+factor X → effect on blood loss
+e.g Parity ≥ 4 → 220ml.
+★ Interpretation: A patient with multiple risk factors might bleed 600-800ml more than another
+
+Page 3 — Friday, September 19 (Week 38, 262-103)
+mo l co.
+Power?? Gives clinicians ways to re-estimate expected haemorrhage magnitude
+e.g predicted blood loss = 1400ml , prep 2 units of blood immediately
+or = 700ml : standard management
+★★ More interesting insight:
+Analyze PPH phenotypes using clustering.
+e.g Cluster 1 (young mothers, long labor, moderate bleeding) Cluster 2 (multiparous women
+with very severe bleeding)
+→ not just | increases PPH but: — increases expected haemorrhage by X ml
+→ Determinants of Haemorrhage severity in primary PPH: A retrospective Quantitative Analysis
+→ 'Modelling blood loss severity in primary PPH using maternal and obstetric factors'
+★ Multicollinearity : 2 or more strongly correlated variables → makes hard for model
+to determine their individual effects.
+dataset has some variables that measure similar things (gravida-num X parity-num)
+→ Avoid unstable models by:
+→ Checking for correlation between predictors [Correlation Matrix] VIF
+Greater correlation (e.g > 0.7) keep one ≈ ~ [parity more relevant??]
+→ VIF < 5 (Variance Inflation Factor)
+→ →
+→ limit predictors
+(Age: maternal risk factor, Parity: Obstetric history, labour duration: delivery complication,
+delivery method: clinical factor, Birth weight: fetal factor, Previous complication: obstetric)
+
+Page 4 — Monday, September 22 (Week 39, 265-100)
+Results of the EDA
+Defined: moderate-pph → 500-1000ml of blood loss →158 || created binary variable
+severe-pph → >1000ml ↓65 severe_pph.
+→ Blood loss distribution:
+— most below 1000; peaks at 500 and 1000, 1500, 2000,
+→ Correlation analysis:
+o High positive correlation between (gravida_num, parity, age) and estimated
+blood loss
+o High positive correlation between delivery_method_clean_LSCS } and est_blood_loss,
+high negative correlation between delivery_method_clean_NVD
+→ Very high positive correlation: parity and gravida
+→ high positive correlation between age and (gravida, parity)
+→ very high positive correlation between 'booking_U' and 'booked_unbooked'
+→ very high negative correlation between delivery methods: (clean_LSCS and clean_NVD)

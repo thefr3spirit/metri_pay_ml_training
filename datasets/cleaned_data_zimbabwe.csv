@@ -1,0 +1,224 @@
+age,gestational_age,booking,gravida,parity,children_alive,past_obst_complications,abnormalities,duration_labour,delivery_method,est_blood_loss,perineum,birth_weight,sex_of_baby,hiv_status,Patient ID,Age,GA,B/U,Gravida,Parity,Children Alive,Past Obst Complications,Abnormalities,Duration of Labour,Delivery method,Est Blood Loss,Perineum,Birth weight,Sex of Baby,HIV Status,est_blood_loss_ml,birth_weight_g,gestational_age_wks,duration_labour_min,hiv_status_num,booked,delivery_method_clean,gravida_num,parity_num,age_years,pph
+29,37,U,2,1,1,1 previous C/S,1 previous C/S,8h 40 min,NVD,600,Episiotomy,2800g,Boy,0,1,29,37,U,2,1,1,1 previous C/S,1 previous C/S,8h 40 min,NVD,600,Episiotomy,2800g,Boy,0,600,2800,37,520,0,unbooked,NVD,2,1,29,1
+17,37,B,1,0,0,nil,nil,20h 35min,NVD,600,Episiotomy,3000g,Boy,0,2,17,37,B,1,0,0,nil,nil,20h 35min,NVD,600,Episiotomy,3000g,Boy,0,600,3000,37,1235,0,booked,NVD,1,0,17,1
+20,41,B,1,0,0,nil,Post dates,21h 25min,NVD,500,First degree tear,3300g,Girl,0,3,20,41,B,1,0,0,nil,Post dates,21h 25min,NVD,500,First degree tear,3300g,Girl,0,500,3300,41,1285,0,booked,NVD,1,0,20,1
+29,39,B,2,1,1,nil,Delayed First Stage Of Labour,19h 25min,NVD,1400,Lacerations,3050g,Girl,0,4,29,39,B,2,1,1,nil,Delayed First Stage Of Labour,19h 25min,NVD,1400,Lacerations,3050g,Girl,0,1400,3050,39,1165,0,booked,NVD,2,1,29,1
+24,43,B,2,1,1,nil,nil,7h 40min,NVD,600,Episiotomy,3500g,Boy,0,5,24,43,B,2,1,1,nil,nil,7h 40min,NVD,600,Episiotomy,3500g,Boy,0,600,3500,43,460,0,booked,NVD,2,1,24,1
+22,38,U,3,2,2,nil,nil,9h 51min,NVD,600,Intact,2900g,Girl,0,6,22,38,U,3,2,2,nil,nil,9h 51min,NVD,600,Intact,2900g,Girl,0,600,2900,38,591,0,unbooked,NVD,3,2,22,1
+15,39,B,1,0,0,nil,Preclampsia,0,Forceps,800,Episiotomy,3300g,Girl,0,7,15,39,B,1,0,0,nil,Preclampsia,0,Forceps,800,Episiotomy,3300g,Girl,0,800,3300,39,0,0,booked,FORCEPS,1,0,15,1
+19,39,B,2,1,1,nil,nil,18h 20min,NVD,1100,Episiotomy,3350g,Girl,0,8,19,39,B,2,1,1,nil,nil,18h 20min,NVD,1100,Episiotomy,3350g,Girl,0,1100,3350,39,1100,0,booked,NVD,2,1,19,1
+28,NSD,U,4,3,3,1 previous C/S,PV Bleeding,0,LSCS,2000,Intact,1500g,Girl,1,9,28,NSD,U,4,3,3,1 previous C/S,PV Bleeding,0,LSCS,2000,Intact,1500g,Girl,1,2000,1500,,0,1,unbooked,LSCS,4,3,28,1
+36,38,B,5,4,2,2 previous StillBirths,nil,19h 20min,NVD,500,Lacerations,3000g,Boy,0,10,36,38,B,5,4,2,2 previous StillBirths,nil,19h 20min,NVD,500,Lacerations,3000g,Boy,0,500,3000,38,1160,0,booked,NVD,5,4,36,1
+27,NSD,B,3,2,2,nil,Prolonged 2nd Stage,25hr 50min,NVD,900,Skin snick,3000g,Girl,0,11,27,NSD,B,3,2,2,nil,Prolonged 2nd Stage,25hr 50min,NVD,900,Skin snick,3000g,Girl,0,900,3000,,1550,0,booked,NVD,3,2,27,1
+20,39,B,1,0,0,nil,Prolonged rupture of Membranes,4h 20min,NVD,500,Episiotomy,3100g,Boy,0,12,20,39,B,1,0,0,nil,Prolonged rupture of Membranes,4h 20min,NVD,500,Episiotomy,3100g,Boy,0,500,3100,39,260,0,booked,NVD,1,0,20,1
+19,36,B,1,0,0,nil,Preterm Labour,12h 40min,NVD,650,Intact,2800g,Girl,0,13,19,36,B,1,0,0,nil,Preterm Labour,12h 40min,NVD,650,Intact,2800g,Girl,0,650,2800,36,760,0,booked,NVD,1,0,19,1
+21,36,B,1,0,0,nil,Draining clear liquor,29h 39min,NVD,500,Episiotomy,2500g,Girl,1,14,21,36,B,1,0,0,nil,Draining clear liquor,29h 39min,NVD,500,Episiotomy,2500g,Girl,1,500,2500,36,1779,1,booked,NVD,1,0,21,1
+36,40,B,4,3,3,nil,Oedema of lower limbs,9h 58min,NVD,800,Intact,4100g,Girl,0,15,36,40,B,4,3,3,nil,Oedema of lower limbs,9h 58min,NVD,800,Intact,4100g,Girl,0,800,4100,40,598,0,booked,NVD,4,3,36,1
+31,NSD,B,4,2,2,1 miscarriage,Draining clear liquor,0,LSCS,1000,Intact,2600g,Boy,0,16,31,NSD,B,4,2,2,1 miscarriage,Draining clear liquor,0,LSCS,1000,Intact,2600g,Boy,0,1000,2600,,0,0,booked,LSCS,4,2,31,1
+30,40,B,3,2,2,nil,PIH,11h 20min,NVD,800,Intact,3100g,Girl,0,17,30,40,B,3,2,2,nil,PIH,11h 20min,NVD,800,Intact,3100g,Girl,0,800,3100,40,680,0,booked,NVD,3,2,30,1
+33,39,B,3,2,1,Early NeoNatal Death,nil,0,LSCS,2050,Intact,3500g,Girl,0,18,33,39,B,3,2,1,Early NeoNatal Death,nil,0,LSCS,2050,Intact,3500g,Girl,0,2050,3500,39,0,0,booked,LSCS,3,2,33,1
+23,NSD,B,2,1,1,nil,Delayed First Stage Of Labour,8h 30min,NVD,750,Episiotomy,4400g,Girl,0,19,23,NSD,B,2,1,1,nil,Delayed First Stage Of Labour,8h 30min,NVD,750,Episiotomy,4400g,Girl,0,750,4400,,510,0,booked,NVD,2,1,23,1
+21,37,B,2,1,0,Early NeoNatal Death,nil,missing data,NVD,600,Episiotomy,3500g,Boy,0,20,21,37,B,2,1,0,Early NeoNatal Death,nil,missing data,NVD,600,Episiotomy,3500g,Boy,0,600,3500,37,,0,booked,NVD,2,1,21,1
+26,NSD,U,4,2,2,Ectopic Pregnancy,Reduced fetal mvts,0,LSCS,1500,Intact,3000g,Girl,Unknown,21,26,NSD,U,4,2,2,Ectopic Pregnancy,Reduced fetal mvts,0,LSCS,1500,Intact,3000g,Girl,Unknown,1500,3000,,0,,unbooked,LSCS,4,2,26,1
+26,41,B,4,3,3,Nil,Nil,9h 52min,NVD,570,Peri urethral tear,3500g,Girl,0,22,26,41,B,4,3,3,Nil,Nil,9h 52min,NVD,570,Peri urethral tear,3500g,Girl,0,570,3500,41,592,0,booked,NVD,4,3,26,1
+22,NSD,B,2,1,1,Nil,UTI and Anaemia,10h 50min,NVD,900,Peri urethral tear,1900G,Girl,1,23,22,NSD,B,2,1,1,Nil,UTI and Anaemia,10h 50min,NVD,900,Peri urethral tear,1900G,Girl,1,900,1900,,650,1,booked,NVD,2,1,22,1
+37,39,B,3,2,2,Nil,Nil,6h 28min,NVD,500,Intact,2750g,Girl,0,24,37,39,B,3,2,2,Nil,Nil,6h 28min,NVD,500,Intact,2750g,Girl,0,500,2750,39,388,0,booked,NVD,3,2,37,1
+31,39,B,4,3,3,LSCS,Nil,5h 50min,NVD,500,First degree tear,3200g,Boy,0,25,31,39,B,4,3,3,LSCS,Nil,5h 50min,NVD,500,First degree tear,3200g,Boy,0,500,3200,39,350,0,booked,NVD,4,3,31,1
+29,42,B,2,1,1,   1 previous C/S,Post dates,0,LSCS,1200,Intact,3700g,Girl,0,26,29,42,B,2,1,1,   1 previous C/S,Post dates,0,LSCS,1200,Intact,3700g,Girl,0,1200,3700,42,0,0,booked,LSCS,2,1,29,1
+23,NSD,B,2,1,1,Nil,Pyrexial,5h 22min,NVD,600,Intact,2400g,Girl,0,27,23,NSD,B,2,1,1,Nil,Pyrexial,5h 22min,NVD,600,Intact,2400g,Girl,0,600,2400,,322,0,booked,NVD,2,1,23,1
+24,41,B,1,0,0,Nil,Prolonged Labour,7h 3min,NVD,500,Peri urethral tear,4000g,Girl,0,28,24,41,B,1,0,0,Nil,Prolonged Labour,7h 3min,NVD,500,Peri urethral tear,4000g,Girl,0,500,4000,41,423,0,booked,NVD,1,0,24,1
+17,NSD,B,1,0,0,Nil,Teenage pregnancy,12h 39min,NVD,750,Episiotomy,3250g,Boy,0,29,17,NSD,B,1,0,0,Nil,Teenage pregnancy,12h 39min,NVD,750,Episiotomy,3250g,Boy,0,750,3250,,759,0,booked,NVD,1,0,17,1
+34,NSD,B,2,1,1,Nil,PIH,0,LSCS,1100,Intact,2900g,Boy,0,30,34,NSD,B,2,1,1,Nil,PIH,0,LSCS,1100,Intact,2900g,Boy,0,1100,2900,,0,0,booked,LSCS,2,1,34,1
+20,39,B,2,1,1,Nil,Post dates,17h 30min,NVD,500,Episiotomy,3400g,Girl,0,31,20,39,B,2,1,1,Nil,Post dates,17h 30min,NVD,500,Episiotomy,3400g,Girl,0,500,3400,39,1050,0,booked,NVD,2,1,20,1
+24,40,B,2,1,1,PIH,PIH,0,LSCS,1000,Intact,3700g,Girl,0,32,24,40,B,2,1,1,PIH,PIH,0,LSCS,1000,Intact,3700g,Girl,0,1000,3700,40,0,0,booked,LSCS,2,1,24,1
+26,40,B,1,0,0,Nil,Delayed first stage of labour,14h 45min,NVD,700,Episiotomy,3100g,Boy,0,33,26,40,B,1,0,0,Nil,Delayed first stage of labour,14h 45min,NVD,700,Episiotomy,3100g,Boy,0,700,3100,40,885,0,booked,NVD,1,0,26,1
+25,28,B,3,2,1,1 Early Neonatal Death,APH,0,LSCS,2000,Intact,1300g MSB,Boy,1,34,25,28,B,3,2,1,1 Early Neonatal Death,APH,0,LSCS,2000,Intact,1300g MSB,Boy,1,2000,1300,28,0,1,booked,LSCS,3,2,25,1
+36,NSD,U,5,4,4,Nil,APH,0,LSCS,1500,Intact,2650g Fresh SB,Boy,Unknown,35,36,NSD,U,5,4,4,Nil,APH,0,LSCS,1500,Intact,2650g Fresh SB,Boy,Unknown,1500,2650,,0,,unbooked,LSCS,5,4,36,1
+26,NSD,B,1,0,0,Nil,PIH,12h 7min,NVD,500,First degree tear,3000g,Boy,0,36,26,NSD,B,1,0,0,Nil,PIH,12h 7min,NVD,500,First degree tear,3000g,Boy,0,500,3000,,727,0,booked,NVD,1,0,26,1
+29,41,B,4,1,1,2 previous miscarriges,Fetal distress,0,LSCS,1500,Intact,3500g,Boy,0,37,29,41,B,4,1,1,2 previous miscarriges,Fetal distress,0,LSCS,1500,Intact,3500g,Boy,0,1500,3500,41,0,0,booked,LSCS,4,1,29,1
+28,33,B,3,2,1,Nil,Oedema,0,LSCS,1100,Intact,1600 Fresh SB,,0,38,28,33,B,3,2,1,Nil,Oedema,0,LSCS,1100,Intact,1600 Fresh SB,,0,1100,1600,33,0,0,booked,LSCS,3,2,28,1
+34,33,B,4,3,3,Nil,Twin Gestation,17h 45min,NVD,1200,Intact,1600g + 1800g,Boy,0,39,34,33,B,4,3,3,Nil,Twin Gestation,17h 45min,NVD,1200,Intact,1600g + 1800g,Boy,0,1200,1600,33,1065,0,booked,NVD,4,3,34,1
+25,39,B,2,1,1,Nil,Nil,19h 36min,NVD,1200,Peri urethral tear,3500g,Boy,0,40,25,39,B,2,1,1,Nil,Nil,19h 36min,NVD,1200,Peri urethral tear,3500g,Boy,0,1200,3500,39,1176,0,booked,NVD,2,1,25,1
+23,NSD,B,1,0,0,Nil,Pre eclampsia + Oedema,9h 55min,NVD,500,Episiotomy,2600g,Boy,0,41,23,NSD,B,1,0,0,Nil,Pre eclampsia + Oedema,9h 55min,NVD,500,Episiotomy,2600g,Boy,0,500,2600,,595,0,booked,NVD,1,0,23,1
+20,NSD,B,1,0,0,Nil,Pre eclampsia ,7h 40min,NVD,580,First degree tear,3000g,Girl,0,42,20,NSD,B,1,0,0,Nil,Pre eclampsia ,7h 40min,NVD,580,First degree tear,3000g,Girl,0,580,3000,,460,0,booked,NVD,1,0,20,1
+38,35,B,4,3,3,Nil,Draining clear liquor,0,LSCS,3000,Intact,2600g,Girl,0,43,38,35,B,4,3,3,Nil,Draining clear liquor,0,LSCS,3000,Intact,2600g,Girl,0,3000,2600,35,0,0,booked,LSCS,4,3,38,1
+26,38,U,3,2,2,1 Previous C/S,Nil,3h 50min,NVD,550,First degree tear,2700g,Girl,Unknown,44,26,38,U,3,2,2,1 Previous C/S,Nil,3h 50min,NVD,550,First degree tear,2700g,Girl,Unknown,550,2700,38,230,,unbooked,NVD,3,2,26,1
+39,41,B,4,3,3,Nil,Bulky abdomen,18h 33min,NVD,600,Lacerations,4250g,Boy,0,45,39,41,B,4,3,3,Nil,Bulky abdomen,18h 33min,NVD,600,Lacerations,4250g,Boy,0,600,4250,41,1113,0,booked,NVD,4,3,39,1
+23,37,B,2,1,0,Previous StillBirth,Nil,5h 20min,NVD,700,Cervical tear,2700g,Boy,0,46,23,37,B,2,1,0,Previous StillBirth,Nil,5h 20min,NVD,700,Cervical tear,2700g,Boy,0,700,2700,37,320,0,booked,NVD,2,1,23,1
+18,39,B,1,0,0,Nil,Nil,17h 25min,NVD,700,Episiotomy,3100g,Boy,0,47,18,39,B,1,0,0,Nil,Nil,17h 25min,NVD,700,Episiotomy,3100g,Boy,0,700,3100,39,1045,0,booked,NVD,1,0,18,1
+17,39,B,1,0,0,Nil,Nil,5h 29min,NVD,600,Episiotomy,2900g,Girl,0,48,17,39,B,1,0,0,Nil,Nil,5h 29min,NVD,600,Episiotomy,2900g,Girl,0,600,2900,39,329,0,booked,NVD,1,0,17,1
+21,40,B,2,1,1,Nil,Short Stature,10h 25min,NVD,600,Intact,3300g,Boy,0,49,21,40,B,2,1,1,Nil,Short Stature,10h 25min,NVD,600,Intact,3300g,Boy,0,600,3300,40,625,0,booked,NVD,2,1,21,1
+29,NSD,B,3,2,2,1 Previous C/S,Nil,6h 49min,NVD,1500,First degree tear,3000g,Girl,0,50,29,NSD,B,3,2,2,1 Previous C/S,Nil,6h 49min,NVD,1500,First degree tear,3000g,Girl,0,1500,3000,,409,0,booked,NVD,3,2,29,1
+39,26,U,6,5,5,Nil,Failed Induction,0,LSCS,1600,Intact,500g MSB,,Unknown,51,39,26,U,6,5,5,Nil,Failed Induction,0,LSCS,1600,Intact,500g MSB,,Unknown,1600,500,26,0,,unbooked,LSCS,6,5,39,1
+32,NSD,U,3,2,2,Nil,Nil,8h 20min,NVD,1100,Vaginal tear,3000g,Boy,Unknown,52,32,NSD,U,3,2,2,Nil,Nil,8h 20min,NVD,1100,Vaginal tear,3000g,Boy,Unknown,1100,3000,,500,,unbooked,NVD,3,2,32,1
+28,41,B,2,1,1,Nil,Nil,13h 25min,NVD,1000,Lacerations,3800g,Girl,0,53,28,41,B,2,1,1,Nil,Nil,13h 25min,NVD,1000,Lacerations,3800g,Girl,0,1000,3800,41,805,0,booked,NVD,2,1,28,1
+19,40,B,1,0,0,Nil,Nil,12h 35min,NVD,600,Episiotomy,3650g ,Boy,0,54,19,40,B,1,0,0,Nil,Nil,12h 35min,NVD,600,Episiotomy,3650g ,Boy,0,600,3650,40,755,0,booked,NVD,1,0,19,1
+32,NSD,U,4,3,3,Nil,PIH,0,LSCS,1800,Intact,3500g,Boy,1,55,32,NSD,U,4,3,3,Nil,PIH,0,LSCS,1800,Intact,3500g,Boy,1,1800,3500,,0,1,unbooked,LSCS,4,3,32,1
+19,NSD,U,1,0,0,Nil,Nil,11h 55min,NVD,500,,200g MSB,,1,56,19,NSD,U,1,0,0,Nil,Nil,11h 55min,NVD,500,,200g MSB,,1,500,200,,715,1,unbooked,NVD,1,0,19,1
+25,38,B,2,1,1,Nil,Twin Gestation,5h 28m,NVD,600,Intact,3100g + 3200g,Girl,0,57,25,38,B,2,1,1,Nil,Twin Gestation,5h 28m,NVD,600,Intact,3100g + 3200g,Girl,0,600,3100,38,300,0,booked,NVD,2,1,25,1
+31,38,B,1,0,0,Nil,Nil,0,LSCS,1000,Intact,3200g,Boy,0,58,31,38,B,1,0,0,Nil,Nil,0,LSCS,1000,Intact,3200g,Boy,0,1000,3200,38,0,0,booked,LSCS,1,0,31,1
+22,NSD,U,2,1,1,Nil,Nil,4h 30min,NVD,900,Intact,3500g ,Girl,Unknown,59,22,NSD,U,2,1,1,Nil,Nil,4h 30min,NVD,900,Intact,3500g ,Girl,Unknown,900,3500,,270,,unbooked,NVD,2,1,22,1
+32,38,B,2,1,0,1 Previous C/S + StillBirth,PIH,12h,NVD,560,First degree tear,3900g,Boy,0,60,32,38,B,2,1,0,1 Previous C/S + StillBirth,PIH,12h,NVD,560,First degree tear,3900g,Boy,0,560,3900,38,720,0,booked,NVD,2,1,32,1
+25,NSD,B,3,2,2,Nil,Fetal Distress + Draining,0,LSCS,1000,Intact,3000g,Girl,0,61,25,NSD,B,3,2,2,Nil,Fetal Distress + Draining,0,LSCS,1000,Intact,3000g,Girl,0,1000,3000,,0,0,booked,LSCS,3,2,25,1
+34,39,B,2,1,1,Nil,Low lying Placenta,4h 2min,NVD,1010,Lateral wall tear,2000g,Girl,1,62,34,39,B,2,1,1,Nil,Low lying Placenta,4h 2min,NVD,1010,Lateral wall tear,2000g,Girl,1,1010,2000,39,242,1,booked,NVD,2,1,34,1
+38,40,B,4,3,3,Nil,Nil,26h 59min,NVD,500,Intact,3300g,Girl,1,63,38,40,B,4,3,3,Nil,Nil,26h 59min,NVD,500,Intact,3300g,Girl,1,500,3300,40,1619,1,booked,NVD,4,3,38,1
+42,40,B,5,4,2,Early Neonatal Death + Neonatal Deth,Grand multipara,7h 51min,Forceps,1000,Intact,3100g,Boy,1,64,42,40,B,5,4,2,Early Neonatal Death + Neonatal Deth,Grand multipara,7h 51min,Forceps,1000,Intact,3100g,Boy,1,1000,3100,40,471,1,booked,FORCEPS,5,4,42,1
+23,40,B,3,1,0,Miscarriage + Neonatal Death,Nil,12h 17m,NVD,550,First degree tear,3500g,Girl,0,65,23,40,B,3,1,0,Miscarriage + Neonatal Death,Nil,12h 17m,NVD,550,First degree tear,3500g,Girl,0,550,3500,40,720,0,booked,NVD,3,1,23,1
+24,NSD,B,3,2,2,Nil,Preterm Labour,11h 35min,NVD,658,Peri urethral tear,3300g,Boy,0,66,24,NSD,B,3,2,2,Nil,Preterm Labour,11h 35min,NVD,658,Peri urethral tear,3300g,Boy,0,658,3300,,695,0,booked,NVD,3,2,24,1
+20,37,B,1,0,0,Nil,Bleeding FHNH,0,LSCS,1000,Intact,4250g SB,Boy,0,67,20,37,B,1,0,0,Nil,Bleeding FHNH,0,LSCS,1000,Intact,4250g SB,Boy,0,1000,4250,37,0,0,booked,LSCS,1,0,20,1
+21,NSD,B,1,0,0,Nil,Prolonged rupture of Membranes,9h 9min,NVD,900,Episiotomy,3800g,Girl,1,68,21,NSD,B,1,0,0,Nil,Prolonged rupture of Membranes,9h 9min,NVD,900,Episiotomy,3800g,Girl,1,900,3800,,549,1,booked,NVD,1,0,21,1
+40,41,B,5,3,2,1 miscarriage + 1 ENND,Post dates,0,LSCS,3000,Intact,3400g SB,Boy,0,69,40,41,B,5,3,2,1 miscarriage + 1 ENND,Post dates,0,LSCS,3000,Intact,3400g SB,Boy,0,3000,3400,41,0,0,booked,LSCS,5,3,40,1
+23,NSD,B,2,1,1,PIH,PIH,,NVD,900,Episiotomy,3450g,Girl,0,70,23,NSD,B,2,1,1,PIH,PIH,,NVD,900,Episiotomy,3450g,Girl,0,900,3450,,,0,booked,NVD,2,1,23,1
+40,NSD,B,9,8,7,1 miscarriage,PV Bleeding,0,LSCS,1000,Intact,1650g MSB,Girl,Unknown,71,40,NSD,B,9,8,7,1 miscarriage,PV Bleeding,0,LSCS,1000,Intact,1650g MSB,Girl,Unknown,1000,1650,,0,,booked,LSCS,9,8,40,1
+34,NSD,B,4,3,3,Nil,PIH,0,LSCS,1000,Intact,3000g,Boy,0,72,34,NSD,B,4,3,3,Nil,PIH,0,LSCS,1000,Intact,3000g,Boy,0,1000,3000,,0,0,booked,LSCS,4,3,34,1
+29,37,B,3,2,2,Nil,Jaundice,18h 57min,NVD,550,Peri urethral tear,,Girl,1,73,29,37,B,3,2,2,Nil,Jaundice,18h 57min,NVD,550,Peri urethral tear,,Girl,1,550,,37,1137,1,booked,NVD,3,2,29,1
+23,41,B,1,0,0,Nil,Nil,21h 42min,NVD,500,Episiotomy,3700g ,Girl,1,74,23,41,B,1,0,0,Nil,Nil,21h 42min,NVD,500,Episiotomy,3700g ,Girl,1,500,3700,41,1302,1,booked,NVD,1,0,23,1
+18,NSD,B,1,0,0,Nil,PIH,9h 21min,NVD,500,Episiotomy,3300g ,Girl,0,75,18,NSD,B,1,0,0,Nil,PIH,9h 21min,NVD,500,Episiotomy,3300g ,Girl,0,500,3300,,561,0,booked,NVD,1,0,18,1
+44,25,B,6,5,5,Cord prolapse,Twin Gestation,3h 18min,NVD,500,Intact,500g + 500g,Girl,0,76,44,25,B,6,5,5,Cord prolapse,Twin Gestation,3h 18min,NVD,500,Intact,500g + 500g,Girl,0,500,500,25,198,0,booked,NVD,6,5,44,1
+29,40,B,4,2,2,Early Neonatal Death ,Nil,0,LSCS,2000,Intact,3500g,Girl,1,77,29,40,B,4,2,2,Early Neonatal Death ,Nil,0,LSCS,2000,Intact,3500g,Girl,1,2000,3500,40,0,1,booked,LSCS,4,2,29,1
+28,41,B,4,3,3,Nil,PIH,10h 27min,NVD,500,Cervical tear,2900g,Girl,0,78,28,41,B,4,3,3,Nil,PIH,10h 27min,NVD,500,Cervical tear,2900g,Girl,0,500,2900,41,627,0,booked,NVD,4,3,28,1
+37,39,B,3,2,2,1 previous C/S,Nil,0,LSCS,1100,Intact,3200g,Boy,Unknown,79,37,39,B,3,2,2,1 previous C/S,Nil,0,LSCS,1100,Intact,3200g,Boy,Unknown,1100,3200,39,0,,booked,LSCS,3,2,37,1
+36,38,B,3,1,1,1 miscarriage,Post dates,0,LSCS,1000,Intact,2900g,Girl,1,80,36,38,B,3,1,1,1 miscarriage,Post dates,0,LSCS,1000,Intact,2900g,Girl,1,1000,2900,38,0,1,booked,LSCS,3,1,36,1
+38,38,B,3,3,3,2 previous C/S + twin gestation,Nil,0,LSCS,1000,Intact,2800g,Boy,1,81,38,38,B,3,3,3,2 previous C/S + twin gestation,Nil,0,LSCS,1000,Intact,2800g,Boy,1,1000,2800,38,0,1,booked,LSCS,3,3,38,1
+21,40,B,1,0,0,Nil,Prolonged Labour,26h 45min,NVD,500,Episiotomy,3650g ,Girl,0,82,21,40,B,1,0,0,Nil,Prolonged Labour,26h 45min,NVD,500,Episiotomy,3650g ,Girl,0,500,3650,40,1605,0,booked,NVD,1,0,21,1
+20,36,U,1,0,0,Nil,Nil,8h 52min,NVD,1000,Episiotomy,2900g,Boy,Unknown,83,20,36,U,1,0,0,Nil,Nil,8h 52min,NVD,1000,Episiotomy,2900g,Boy,Unknown,1000,2900,36,532,,unbooked,NVD,1,0,20,1
+23,40,B,1,0,0,Nil,Post dates,0,LSCS,500,Intact,4000g,Girl,1,84,23,40,B,1,0,0,Nil,Post dates,0,LSCS,500,Intact,4000g,Girl,1,500,4000,40,0,1,booked,LSCS,1,0,23,1
+27,NSD,B,4,3,3,1 previous C/S,Nil,0,LSCS,1000,Intact,2700g,Girl,1,85,27,NSD,B,4,3,3,1 previous C/S,Nil,0,LSCS,1000,Intact,2700g,Girl,1,1000,2700,,0,1,booked,LSCS,4,3,27,1
+28,39,B,4,3,3,1 previous C/S,Twin Gestation,0,LSCS,1500,Intact,3400g + 3200g,B + G,0,86,28,39,B,4,3,3,1 previous C/S,Twin Gestation,0,LSCS,1500,Intact,3400g + 3200g,B + G,0,1500,3400,39,0,0,booked,LSCS,4,3,28,1
+21,39,B,1,0,0,Nil,Nil,10h 49min,NVD,1200,Episiotomy,3500g,Girl,0,87,21,39,B,1,0,0,Nil,Nil,10h 49min,NVD,1200,Episiotomy,3500g,Girl,0,1200,3500,39,649,0,booked,NVD,1,0,21,1
+31,42,B,3,2,2,Nil,Prolonged Labour,14h 23min,NVD,500,First degree tear,3300g,Girl,0,88,31,42,B,3,2,2,Nil,Prolonged Labour,14h 23min,NVD,500,First degree tear,3300g,Girl,0,500,3300,42,863,0,booked,NVD,3,2,31,1
+37,35,U,5,4,4,2 previous C/S,Nil,0,LSCS,1000,Intact,1900g,Boy,1,89,37,35,U,5,4,4,2 previous C/S,Nil,0,LSCS,1000,Intact,1900g,Boy,1,1000,1900,35,0,1,unbooked,LSCS,5,4,37,1
+22,40,B,2,1,1,1 previous C/S,Nil,0,LSCS,2000,Intact,3100g,Girl,0,90,22,40,B,2,1,1,1 previous C/S,Nil,0,LSCS,2000,Intact,3100g,Girl,0,2000,3100,40,0,0,booked,LSCS,2,1,22,1
+28,36,B,4,3,3,Nil,PV Bleeding,,NVD,780,Intact,1750g MSB,Boy,0,91,28,36,B,4,3,3,Nil,PV Bleeding,,NVD,780,Intact,1750g MSB,Boy,0,780,1750,36,,0,booked,NVD,4,3,28,1
+22,40,B,2,1,1,Nil,Nil,3h 10min,NVD,500,Intact,3600g,Boy,0,92,22,40,B,2,1,1,Nil,Nil,3h 10min,NVD,500,Intact,3600g,Boy,0,500,3600,40,190,0,booked,NVD,2,1,22,1
+31,35,B,3,2,2,Nil,PIH,0,LSCS,1000,Intact,3000g,Girl,0,93,31,35,B,3,2,2,Nil,PIH,0,LSCS,1000,Intact,3000g,Girl,0,1000,3000,35,0,0,booked,LSCS,3,2,31,1
+37,38,B,5,4,4,Nil,Nil,6h 9min,NVD,700,First degree tear,3800g,Boy,1,94,37,38,B,5,4,4,Nil,Nil,6h 9min,NVD,700,First degree tear,3800g,Boy,1,700,3800,38,369,1,booked,NVD,5,4,37,1
+19,42,B,1,0,0,Nil,PIH + Postdates,3h 56min,NVD,1050,Episiotomy,3600g,Girl,0,95,19,42,B,1,0,0,Nil,PIH + Postdates,3h 56min,NVD,1050,Episiotomy,3600g,Girl,0,1050,3600,42,236,0,booked,NVD,1,0,19,1
+28,NSD,B,3,2,2,Nil,Twin Gestation,0,LSCS,1200,Intact,2700g + 3100g,Boy,0,96,28,NSD,B,3,2,2,Nil,Twin Gestation,0,LSCS,1200,Intact,2700g + 3100g,Boy,0,1200,2700,,0,0,booked,LSCS,3,2,28,1
+32,39,B,3,2,2,Nil,Nil,6h 5min,NVD,800,Intact,2800g,Girl,1,97,32,39,B,3,2,2,Nil,Nil,6h 5min,NVD,800,Intact,2800g,Girl,1,800,2800,39,365,1,booked,NVD,3,2,32,1
+32,40,B,3,2,1,1 NND,APH,13h 13min,NVD,700,First degree tear,3400g,Girl,0,98,32,40,B,3,2,1,1 NND,APH,13h 13min,NVD,700,First degree tear,3400g,Girl,0,700,3400,40,793,0,booked,NVD,3,2,32,1
+26,NSD,B,3,2,2,1 previous C/S,Genital Warts,,NVD,550,Intact,2900g,Girl,1,99,26,NSD,B,3,2,2,1 previous C/S,Genital Warts,,NVD,550,Intact,2900g,Girl,1,550,2900,,,1,booked,NVD,3,2,26,1
+30,37,B,3,2,2,2 previous C/S,Nil,0,LSCS,1000,Intact,3000g,Boy,0,100,30,37,B,3,2,2,2 previous C/S,Nil,0,LSCS,1000,Intact,3000g,Boy,0,1000,3000,37,0,0,booked,LSCS,3,2,30,1
+23,38,B,2,1,1,Nil,Nil,13h 42min,NVD,820,Intact,3250g,Girl,0,101,23,38,B,2,1,1,Nil,Nil,13h 42min,NVD,820,Intact,3250g,Girl,0,820,3250,38,822,0,booked,NVD,2,1,23,1
+39,32,B,6,1,1,3 UID + ENND,Bad Obstetric History,17h 20min,LSCS,1500,Intact,1700g,Boy,0,102,39,32,B,6,1,1,3 UID + ENND,Bad Obstetric History,17h 20min,LSCS,1500,Intact,1700g,Boy,0,1500,1700,32,1040,0,booked,LSCS,6,1,39,1
+35,40,B,3,2,1,1 previous C/S,Nil,0,LSCS,1500,Intact,3100g,Boy,0,103,35,40,B,3,2,1,1 previous C/S,Nil,0,LSCS,1500,Intact,3100g,Boy,0,1500,3100,40,0,0,booked,LSCS,3,2,35,1
+36,NSD,U,2,1,1,Nil,APH,0,LSCS,1200,Intact,1450g,Boy,0,104,36,NSD,U,2,1,1,Nil,APH,0,LSCS,1200,Intact,1450g,Boy,0,1200,1450,,0,0,unbooked,LSCS,2,1,36,1
+30,37,B,5,4,2,2 previous C/S +2 StillBirths,Nil,0,LSCS,1000,Intact,3500g,Girl,0,105,30,37,B,5,4,2,2 previous C/S +2 StillBirths,Nil,0,LSCS,1000,Intact,3500g,Girl,0,1000,3500,37,0,0,booked,LSCS,5,4,30,1
+16,38,B,1,0,0,Nil,PIH,12h 13min,NVD,700,Episiotomy,3000g,Boy,0,106,16,38,B,1,0,0,Nil,PIH,12h 13min,NVD,700,Episiotomy,3000g,Boy,0,700,3000,38,733,0,booked,NVD,1,0,16,1
+17,NSD,B,1,0,0,Nil,Nil,5h 55min,NVD,600,Episiotomy,3500g,Boy,0,107,17,NSD,B,1,0,0,Nil,Nil,5h 55min,NVD,600,Episiotomy,3500g,Boy,0,600,3500,,355,0,booked,NVD,1,0,17,1
+33,22,U,2,1,1,1 previous C/S,Ill,0,LSCS,2000,Intact,,,Unknown,108,33,22,U,2,1,1,1 previous C/S,Ill,0,LSCS,2000,Intact,,,Unknown,2000,,22,0,,unbooked,LSCS,2,1,33,1
+22,34,B,1,0,0,Nil,Nil,9h 25min,NVD,780,Lacerations,1850g,Girl,0,109,22,34,B,1,0,0,Nil,Nil,9h 25min,NVD,780,Lacerations,1850g,Girl,0,780,1850,34,565,0,booked,NVD,1,0,22,1
+24,24,U,3,2,2,Nil,Anaemia,Precipitate,NVD,1200,Intact,750g,Girl,1,110,24,24,U,3,2,2,Nil,Anaemia,Precipitate,NVD,1200,Intact,750g,Girl,1,1200,750,24,,1,unbooked,NVD,3,2,24,1
+33,40,U,4,3,2,1 miscarriage,Eclampsia + APH,0,LSCS,1200,Intact,2600g MSB,Girl,0,111,33,40,U,4,3,2,1 miscarriage,Eclampsia + APH,0,LSCS,1200,Intact,2600g MSB,Girl,0,1200,2600,40,0,0,unbooked,LSCS,4,3,33,1
+24,NSD,B,2,1,1,1 previous C/S,Nil,0,LSCS,1000,Intact,3700g,Boy,0,112,24,NSD,B,2,1,1,1 previous C/S,Nil,0,LSCS,1000,Intact,3700g,Boy,0,1000,3700,,0,0,booked,LSCS,2,1,24,1
+16,41,B,1,0,0,Nil,PIH,9h 50min,NVD,500,Episiotomy,3850g,Boy,0,113,16,41,B,1,0,0,Nil,PIH,9h 50min,NVD,500,Episiotomy,3850g,Boy,0,500,3850,41,590,0,booked,NVD,1,0,16,1
+18,40,B,1,0,0,Nil,Genital Warts,0,LSCS,1000,Intact,3100g,Boy,1,114,18,40,B,1,0,0,Nil,Genital Warts,0,LSCS,1000,Intact,3100g,Boy,1,1000,3100,40,0,1,booked,LSCS,1,0,18,1
+42,40,B,4,3,3,Nil,Varicose,0,LSCS,1200,Intact,3500g,Girl,1,115,42,40,B,4,3,3,Nil,Varicose,0,LSCS,1200,Intact,3500g,Girl,1,1200,3500,40,0,1,booked,LSCS,4,3,42,1
+35,38,B,4,3,3,2 previous C/S,Nil,0,LSCS,1000,Intact,2800g,Girl,0,116,35,38,B,4,3,3,2 previous C/S,Nil,0,LSCS,1000,Intact,2800g,Girl,0,1000,2800,38,0,0,booked,LSCS,4,3,35,1
+31,38,B,4,3,3,1 previous C/S,Nil,18h 30min,NVD,600,Skin snick,2900g,Girl,0,117,31,38,B,4,3,3,1 previous C/S,Nil,18h 30min,NVD,600,Skin snick,2900g,Girl,0,600,2900,38,1110,0,booked,NVD,4,3,31,1
+31,38,B,6,3,3,2 previous miscarriges,Nil,36h 5min,NVD,700,Lacerations,3300g,Girl,0,118,31,38,B,6,3,3,2 previous miscarriges,Nil,36h 5min,NVD,700,Lacerations,3300g,Girl,0,700,3300,38,2165,0,booked,NVD,6,3,31,1
+22,NSD,U,3,1,1,Previous Abortion,Preterm Labour + Gestation,0,Abortion,1600,Intact,450g + 350g,Girl,0,119,22,NSD,U,3,1,1,Previous Abortion,Preterm Labour + Gestation,0,Abortion,1600,Intact,450g + 350g,Girl,0,1600,450,,0,0,unbooked,ABORTION,3,1,22,1
+41,28,B,5,4,4,Nil,No fetal movements,0,LSCS,2000,Intact,900g,Girl,1,120,41,28,B,5,4,4,Nil,No fetal movements,0,LSCS,2000,Intact,900g,Girl,1,2000,900,28,0,1,booked,LSCS,5,4,41,1
+22,40,B,1,0,0,Nil,Nil,14h 50min,NVD,600,Lacerations,2800g,Boy,0,121,22,40,B,1,0,0,Nil,Nil,14h 50min,NVD,600,Lacerations,2800g,Boy,0,600,2800,40,890,0,booked,NVD,1,0,22,1
+23,NSD,B,2,1,1,1 previous C/S,Nil,0,LSCS,1200,Intact,2500g,Girl,0,122,23,NSD,B,2,1,1,1 previous C/S,Nil,0,LSCS,1200,Intact,2500g,Girl,0,1200,2500,,0,0,booked,LSCS,2,1,23,1
+22,36,B,2,0,0,Early Neonatal Death ,PIH,0,LSCS,2000,Intact,2750g,Boy,0,123,22,36,B,2,0,0,Early Neonatal Death ,PIH,0,LSCS,2000,Intact,2750g,Boy,0,2000,2750,36,0,0,booked,LSCS,2,0,22,1
+27,NSD,U,2,1,1,Nil,Nil,2h 25min,NVD,650,Episiotomy,3100g,Girl,0,124,27,NSD,U,2,1,1,Nil,Nil,2h 25min,NVD,650,Episiotomy,3100g,Girl,0,650,3100,,145,0,unbooked,NVD,2,1,27,1
+32,28,B,3,2,2,2 previous C/S,Nil,0,LSCS,2500,Intact,3550g,Boy,1,125,32,28,B,3,2,2,2 previous C/S,Nil,0,LSCS,2500,Intact,3550g,Boy,1,2500,3550,28,0,1,booked,LSCS,3,2,32,1
+41,37,B,4,3,3,Nil,PIH,0,LSCS,1100,Intact,3350g,Girl,0,126,41,37,B,4,3,3,Nil,PIH,0,LSCS,1100,Intact,3350g,Girl,0,1100,3350,37,0,0,booked,LSCS,4,3,41,1
+23,37,B,1,0,0,Nil,Fetal distress,10h 18min,NVD,670,Skin snick,3700g,Girl,0,127,23,37,B,1,0,0,Nil,Fetal distress,10h 18min,NVD,670,Skin snick,3700g,Girl,0,670,3700,37,618,0,booked,NVD,1,0,23,1
+27,40,B,2,1,1,Nil,FHNH,16h 45min,NVD,1500,Episiotomy,3800g MSB,,0,128,27,40,B,2,1,1,Nil,FHNH,16h 45min,NVD,1500,Episiotomy,3800g MSB,,0,1500,3800,40,1005,0,booked,NVD,2,1,27,1
+23,39,B,3,2,0,1 miscarriage + 1 ENND,Nil,2h 30min,NVD,550,Skin snick,3500g,Girl,0,129,23,39,B,3,2,0,1 miscarriage + 1 ENND,Nil,2h 30min,NVD,550,Skin snick,3500g,Girl,0,550,3500,39,150,0,booked,NVD,3,2,23,1
+25,40,B,2,1,1,1 previous Vacuum Extraction,Nil,14h 24min,NVD,500,Peri urethral tear,3700g,Boy,0,130,25,40,B,2,1,1,1 previous Vacuum Extraction,Nil,14h 24min,NVD,500,Peri urethral tear,3700g,Boy,0,500,3700,40,864,0,booked,NVD,2,1,25,1
+20,39,B,1,0,0,Nil,MSL + CPD,0,LSCS,1000,Intact,3100g,Boy,1,131,20,39,B,1,0,0,Nil,MSL + CPD,0,LSCS,1000,Intact,3100g,Boy,1,1000,3100,39,0,1,booked,LSCS,1,0,20,1
+32,38,B,3,2,1,2 previous C/S,LAP,0,LSCS,1800,Intact,3500g,Girl,0,132,32,38,B,3,2,1,2 previous C/S,LAP,0,LSCS,1800,Intact,3500g,Girl,0,1800,3500,38,0,0,booked,LSCS,3,2,32,1
+24,40,B,3,2,2,Nil,Big Abdomen,9h 50min,NVD,550,Intact,3600g,Girl,0,133,24,40,B,3,2,2,Nil,Big Abdomen,9h 50min,NVD,550,Intact,3600g,Girl,0,550,3600,40,590,0,booked,NVD,3,2,24,1
+29,NSD,B,3,2,2,Nil,MSL,8h 25min,NVD,2100,,3260g,Boy,0,134,29,NSD,B,3,2,2,Nil,MSL,8h 25min,NVD,2100,,3260g,Boy,0,2100,3260,,505,0,booked,NVD,3,2,29,1
+34,38,B,4,2,2,Abortion,Nil,Advanced,NVD,600,First degree tear,3320g,Girl,0,135,34,38,B,4,2,2,Abortion,Nil,Advanced,NVD,600,First degree tear,3320g,Girl,0,600,3320,38,,0,booked,NVD,4,2,34,1
+27,37,B,2,1,1,Nil,PIH + Twin Gestation,3h 38min,NVD,600,Vaginal tear,2100g +2100g,Girl,0,136,27,37,B,2,1,1,Nil,PIH + Twin Gestation,3h 38min,NVD,600,Vaginal tear,2100g +2100g,Girl,0,600,2100,37,218,0,booked,NVD,2,1,27,1
+28,40,B,2,1,1,Nil,APH,13h 20min,NVD,600,First degree tear,3000g,Girl,0,137,28,40,B,2,1,1,Nil,APH,13h 20min,NVD,600,First degree tear,3000g,Girl,0,600,3000,40,800,0,booked,NVD,2,1,28,1
+25,38,B,2,1,1,1 previous C/S,Nil,0,LSCS,1000,Intact,3400g,Boy,0,138,25,38,B,2,1,1,1 previous C/S,Nil,0,LSCS,1000,Intact,3400g,Boy,0,1000,3400,38,0,0,booked,LSCS,2,1,25,1
+18,NSD,B,1,0,0,Nil,PIH + Fetal distress,4h 35min,NVD,755,First degree tear,3070g,Boy,0,139,18,NSD,B,1,0,0,Nil,PIH + Fetal distress,4h 35min,NVD,755,First degree tear,3070g,Boy,0,755,3070,,275,0,booked,NVD,1,0,18,1
+38,40,B,7,6,6,Nil,Nil,3h 18min,NVD,600,Intact,3400g,Girl,0,140,38,40,B,7,6,6,Nil,Nil,3h 18min,NVD,600,Intact,3400g,Girl,0,600,3400,40,198,0,booked,NVD,7,6,38,1
+43,39,B,4,3,3,1 previous C/S,PIH,5h 35min,NVD,1000,Intact,3500g,Girl,0,141,43,39,B,4,3,3,1 previous C/S,PIH,5h 35min,NVD,1000,Intact,3500g,Girl,0,1000,3500,39,335,0,booked,NVD,4,3,43,1
+28,40,B,2,1,1,Nil,Twin Gestation,6h 26min,NVD,1800,Intact,3100g + 2100g,Boy,0,142,28,40,B,2,1,1,Nil,Twin Gestation,6h 26min,NVD,1800,Intact,3100g + 2100g,Boy,0,1800,3100,40,386,0,booked,NVD,2,1,28,1
+29,39,B,4,3,3,Nil,Nil,7h 45min,NVD,550,Skin snick,4100g,Boy,0,143,29,39,B,4,3,3,Nil,Nil,7h 45min,NVD,550,Skin snick,4100g,Boy,0,550,4100,39,465,0,booked,NVD,4,3,29,1
+30,40,B,2,1,1,Nil,PIH,5h 25min,NVD,900,Intact,3300g,Girl,0,144,30,40,B,2,1,1,Nil,PIH,5h 25min,NVD,900,Intact,3300g,Girl,0,900,3300,40,325,0,booked,NVD,2,1,30,1
+35,NSD,B,4,3,3,Nil,PIH,8h 18min,NVD,500,Intact,3000g,Boy,0,145,35,NSD,B,4,3,3,Nil,PIH,8h 18min,NVD,500,Intact,3000g,Boy,0,500,3000,,498,0,booked,NVD,4,3,35,1
+29,41,B,2,1,1,Nil,Post dates,5h 5min,NVD,1500,First degree tear,3390g,Girl,0,146,29,41,B,2,1,1,Nil,Post dates,5h 5min,NVD,1500,First degree tear,3390g,Girl,0,1500,3390,41,305,0,booked,NVD,2,1,29,1
+28,37,B,4,3,3,Nil,Twin Gestation,4h 55min,NVD,1000,Intact,1350g + 1650g,Girl,0,147,28,37,B,4,3,3,Nil,Twin Gestation,4h 55min,NVD,1000,Intact,1350g + 1650g,Girl,0,1000,1350,37,295,0,booked,NVD,4,3,28,1
+17,39,B,1,0,0,Nil,Post dates,26h 35min,NVD,600,Episiotomy,3200g,Girl,0,148,17,39,B,1,0,0,Nil,Post dates,26h 35min,NVD,600,Episiotomy,3200g,Girl,0,600,3200,39,1595,0,booked,NVD,1,0,17,1
+25,39,B,3,1,1,1 miscarriage,Twin Gestation,8h 31min,NVD,500,Episiotomy,2820g + 2730g,B + G,0,149,25,39,B,3,1,1,1 miscarriage,Twin Gestation,8h 31min,NVD,500,Episiotomy,2820g + 2730g,B + G,0,500,2820,39,511,0,booked,NVD,3,1,25,1
+34,38,B,3,2,2,Nil,Nil,6h 31min,NVD,500,Intact,3400g,Girl,0,150,34,38,B,3,2,2,Nil,Nil,6h 31min,NVD,500,Intact,3400g,Girl,0,500,3400,38,391,0,booked,NVD,3,2,34,1
+16,42,B,1,0,0,Nil,Post dates,11h 29min,NVD,600,Episiotomy,3860g,Boy,0,151,16,42,B,1,0,0,Nil,Post dates,11h 29min,NVD,600,Episiotomy,3860g,Boy,0,600,3860,42,689,0,booked,NVD,1,0,16,1
+29,39,B,3,2,2,1 previous C/S,Nil,8h 24min,NVD,500,Lacerations,2990g,Girl,0,152,29,39,B,3,2,2,1 previous C/S,Nil,8h 24min,NVD,500,Lacerations,2990g,Girl,0,500,2990,39,504,0,booked,NVD,3,2,29,1
+44,NSD,B,4,3,3,Nil,Nil,35h 45min,NVD,700,Skin snick,3700g,Boy,0,153,44,NSD,B,4,3,3,Nil,Nil,35h 45min,NVD,700,Skin snick,3700g,Boy,0,700,3700,,2145,0,booked,NVD,4,3,44,1
+35,36,B,2,1,1,Nil,Nil,14h 50min,NVD,620,Intact,2700g,Girl,1,154,35,36,B,2,1,1,Nil,Nil,14h 50min,NVD,620,Intact,2700g,Girl,1,620,2700,36,890,1,booked,NVD,2,1,35,1
+30,42,B,5,4,4,Nil,Anaemia and Postdates,4h 35min,NVD,518,Intact,4100g,Boy,0,155,30,42,B,5,4,4,Nil,Anaemia and Postdates,4h 35min,NVD,518,Intact,4100g,Boy,0,518,4100,42,275,0,booked,NVD,5,4,30,1
+31,NSD,B,4,3,3,Nil,APH,2h 30min,NVD,550,Skin snick,2250g,Boy,0,156,31,NSD,B,4,3,3,Nil,APH,2h 30min,NVD,550,Skin snick,2250g,Boy,0,550,2250,,150,0,booked,NVD,4,3,31,1
+37,39,B,3,2,2,Nil,Nil,20h 20min,NVD,870,First degree tear,3050g,Girl,1,157,37,39,B,3,2,2,Nil,Nil,20h 20min,NVD,870,First degree tear,3050g,Girl,1,870,3050,39,1220,1,booked,NVD,3,2,37,1
+31,38,B,3,1,1,I previous StillBirth,Nil,24h 42min,NVD,750,Episiotomy,3010g,Boy,1,158,31,38,B,3,1,1,I previous StillBirth,Nil,24h 42min,NVD,750,Episiotomy,3010g,Boy,1,750,3010,38,1482,1,booked,NVD,3,1,31,1
+22,37,B,2,1,1,1 previous C/S + APH,Nil,0,LSCS,1000,Intact,3750g,Boy,0,159,22,37,B,2,1,1,1 previous C/S + APH,Nil,0,LSCS,1000,Intact,3750g,Boy,0,1000,3750,37,0,0,booked,LSCS,2,1,22,1
+34,40,B,2,1,1,Nil,Nil,10h 35min,NVD,1000,Intact,3500g,Girl,0,160,34,40,B,2,1,1,Nil,Nil,10h 35min,NVD,1000,Intact,3500g,Girl,0,1000,3500,40,635,0,booked,NVD,2,1,34,1
+21,NSD,U,2,1,1,Nil,Nil,4h 34min,NVD,920,Lacerations,3220g,Girl,Unknown,161,21,NSD,U,2,1,1,Nil,Nil,4h 34min,NVD,920,Lacerations,3220g,Girl,Unknown,920,3220,,274,,unbooked,NVD,2,1,21,1
+21,35,B,2,1,1,Nil,Pre eclampsia,0,LSCS,1000,Intact,1350g,Boy,0,162,21,35,B,2,1,1,Nil,Pre eclampsia,0,LSCS,1000,Intact,1350g,Boy,0,1000,1350,35,0,0,booked,LSCS,2,1,21,1
+20,35,B,1,0,0,Nil,FHNH,0,LSCS,1500,Intact,2200g MSB,Girl,0,163,20,35,B,1,0,0,Nil,FHNH,0,LSCS,1500,Intact,2200g MSB,Girl,0,1500,2200,35,0,0,booked,LSCS,1,0,20,1
+39,38,B,3,2,2,Nil,FHNH,5h 1min,NVD,500,Episiotomy,3200g MSB,Girl,0,164,39,38,B,3,2,2,Nil,FHNH,5h 1min,NVD,500,Episiotomy,3200g MSB,Girl,0,500,3200,38,301,0,booked,NVD,3,2,39,1
+31,NSD,B,4,3,3,Nil,PIH,13h 45min,NVD,700,First degree tear,3580g,Boy,1,165,31,NSD,B,4,3,3,Nil,PIH,13h 45min,NVD,700,First degree tear,3580g,Boy,1,700,3580,,825,1,booked,NVD,4,3,31,1
+17,42,B,2,1,1,Nil,PIH and Postdate,0,LSCS,1500,Intact,3590g,Boy,0,166,17,42,B,2,1,1,Nil,PIH and Postdate,0,LSCS,1500,Intact,3590g,Boy,0,1500,3590,42,0,0,booked,LSCS,2,1,17,1
+42,NSD,U,6,5,5,Nil,MSL + Cord Prolapse,0,LSCS,1400,Intact,3000g,Boy,0,167,42,NSD,U,6,5,5,Nil,MSL + Cord Prolapse,0,LSCS,1400,Intact,3000g,Boy,0,1400,3000,,0,0,unbooked,LSCS,6,5,42,1
+35,33,B,4,3,3,Nil,Nil,8h 35min,NVD,1000,Intact,1900g,Boy,0,168,35,33,B,4,3,3,Nil,Nil,8h 35min,NVD,1000,Intact,1900g,Boy,0,1000,1900,33,515,0,booked,NVD,4,3,35,1
+19,38,B,1,0,0,Nil,Nil,13h 10min,NVD,600,Episiotomy,3610g,Girl,0,169,19,38,B,1,0,0,Nil,Nil,13h 10min,NVD,600,Episiotomy,3610g,Girl,0,600,3610,38,790,0,booked,NVD,1,0,19,1
+29,NSD,B,3,2,2,Nil,Reduced fetal mvts,0,LSCS,1500,Intact,2500g MSB,Girl,0,170,29,NSD,B,3,2,2,Nil,Reduced fetal mvts,0,LSCS,1500,Intact,2500g MSB,Girl,0,1500,2500,,0,0,booked,LSCS,3,2,29,1
+20,40,B,2,0,0,1 previous C/S,APH,3h 25min,NVD,1000,Intact,3000g,Boy,Unknown,171,20,40,B,2,0,0,1 previous C/S,APH,3h 25min,NVD,1000,Intact,3000g,Boy,Unknown,1000,3000,40,205,,booked,NVD,2,0,20,1
+17,39,B,1,0,0,Nil,Teenage pregnancy,16h 25min,NVD,500,First degree tear,2100g ,Girl,0,172,17,39,B,1,0,0,Nil,Teenage pregnancy,16h 25min,NVD,500,First degree tear,2100g ,Girl,0,500,2100,39,985,0,booked,NVD,1,0,17,1
+24,NSD,U,2,1,1,1 previous C/S,Nil,0,LSCS,1000,Intact,3160g,Boy,Unknown,173,24,NSD,U,2,1,1,1 previous C/S,Nil,0,LSCS,1000,Intact,3160g,Boy,Unknown,1000,3160,,0,,unbooked,LSCS,2,1,24,1
+32,39,U,3,2,2,Nil,PV Bleeding,0,LSCS,2000,Intact,2960g,Girl,0,174,32,39,U,3,2,2,Nil,PV Bleeding,0,LSCS,2000,Intact,2960g,Girl,0,2000,2960,39,0,0,unbooked,LSCS,3,2,32,1
+28,42,B,3,2,2,Nil,Nil,13h 35min,NVD,650,Intact,3000g,Boy,1,175,28,42,B,3,2,2,Nil,Nil,13h 35min,NVD,650,Intact,3000g,Boy,1,650,3000,42,815,1,booked,NVD,3,2,28,1
+29,33,B,3,2,2,Nil,FHNH,Abortion,NVD,900,Intact,3500g,Girl,Unknown,176,29,33,B,3,2,2,Nil,FHNH,Abortion,NVD,900,Intact,3500g,Girl,Unknown,900,3500,33,,,booked,NVD,3,2,29,1
+28,34,B,3,2,2,Nil,Preterm rupture of membranes,0,LSCS,1500,Intact,2500g,Boy,0,177,28,34,B,3,2,2,Nil,Preterm rupture of membranes,0,LSCS,1500,Intact,2500g,Boy,0,1500,2500,34,0,0,booked,LSCS,3,2,28,1
+17,39,B,1,0,0,Nil,Twin Gestation + Oedema,18h 48min,NVD,600,Episiotomy,2200g + 2600g,Boy,0,178,17,39,B,1,0,0,Nil,Twin Gestation + Oedema,18h 48min,NVD,600,Episiotomy,2200g + 2600g,Boy,0,600,2200,39,1128,0,booked,NVD,1,0,17,1
+29,41,B,2,1,0, ENND,Post dates,6h 15min,NVD,600,Episiotomy,3800g,Boy,0,179,29,41,B,2,1,0, ENND,Post dates,6h 15min,NVD,600,Episiotomy,3800g,Boy,0,600,3800,41,375,0,booked,NVD,2,1,29,1
+31,38,B,3,2,2,PPH,Nil,8h 55min,NVD,650,Peri urethral tear,3320g,Boy,0,180,31,38,B,3,2,2,PPH,Nil,8h 55min,NVD,650,Peri urethral tear,3320g,Boy,0,650,3320,38,535,0,booked,NVD,3,2,31,1
+36,39,B,3,2,2,Nil,Fetal distress,0,LSCS,1500,Intact,3760g,Boy,0,181,36,39,B,3,2,2,Nil,Fetal distress,0,LSCS,1500,Intact,3760g,Boy,0,1500,3760,39,0,0,booked,LSCS,3,2,36,1
+19,38,B,1,0,0,Nil,Tachycardia + Pyrexial,Advanced,NVD,1000,Cervical tear,3500g,Girl,0,182,19,38,B,1,0,0,Nil,Tachycardia + Pyrexial,Advanced,NVD,1000,Cervical tear,3500g,Girl,0,1000,3500,38,,0,booked,NVD,1,0,19,1
+25,33,B,2,1,1,Nil,Oligohydramus + Hydrocephalus,0,LSCS,1000,Intact,2230g,Boy,1,183,25,33,B,2,1,1,Nil,Oligohydramus + Hydrocephalus,0,LSCS,1000,Intact,2230g,Boy,1,1000,2230,33,0,1,booked,LSCS,2,1,25,1
+29,39,B,2,1,1,Nil,Nil,8h 51min,NVD,650,First degree tear,2940g,Boy,0,184,29,39,B,2,1,1,Nil,Nil,8h 51min,NVD,650,First degree tear,2940g,Boy,0,650,2940,39,531,0,booked,NVD,2,1,29,1
+36,NSD,B,4,3,3,Nil,Big Abdomen,0,LSCS,1000,Intact,4900g,Boy,0,185,36,NSD,B,4,3,3,Nil,Big Abdomen,0,LSCS,1000,Intact,4900g,Boy,0,1000,4900,,0,0,booked,LSCS,4,3,36,1
+29,42,B,3,2,2,Nil,Post dates,0,LSCS,1000,Intact,2700g,Boy,1,186,29,42,B,3,2,2,Nil,Post dates,0,LSCS,1000,Intact,2700g,Boy,1,1000,2700,42,0,1,booked,LSCS,3,2,29,1
+17,35,B,1,0,0,Nil,Nil,5h 30min,NVD,750,Episiotomy,3300g,Boy,Unknown,187,17,35,B,1,0,0,Nil,Nil,5h 30min,NVD,750,Episiotomy,3300g,Boy,Unknown,750,3300,35,330,,booked,NVD,1,0,17,1
+24,NSD,B,2,1,1,Nil,Eclampsia,11h 58min,NVD,500,Peri urethral tear,1600g MSB,Girl,1,188,24,NSD,B,2,1,1,Nil,Eclampsia,11h 58min,NVD,500,Peri urethral tear,1600g MSB,Girl,1,500,1600,,718,1,booked,NVD,2,1,24,1
+25,NSD,U,3,2,3,Nil,Twin Gestation,2h 30min,NVD,600,Episiotomy,2350g + 2750g,Girl,0,189,25,NSD,U,3,2,3,Nil,Twin Gestation,2h 30min,NVD,600,Episiotomy,2350g + 2750g,Girl,0,600,2350,,150,0,unbooked,NVD,3,2,25,1
+32,29,B,4,3,3,1 previous C/S,Nil,21h 12min,NVD,1200,Intact,3350g,Boy,0,190,32,29,B,4,3,3,1 previous C/S,Nil,21h 12min,NVD,1200,Intact,3350g,Boy,0,1200,3350,29,1272,0,booked,NVD,4,3,32,1
+41,27,B,3,2,2,1 previous miscarriage,Placenta Abruption,0,LSCS,1100,Intact,990g,Boy,0,191,41,27,B,3,2,2,1 previous miscarriage,Placenta Abruption,0,LSCS,1100,Intact,990g,Boy,0,1100,990,27,0,0,booked,LSCS,3,2,41,1
+36,38,B,3,2,2,Nil,Nil,16h 35min,NVD,1500,Peri urethral tear,2550g,Boy,0,192,36,38,B,3,2,2,Nil,Nil,16h 35min,NVD,1500,Peri urethral tear,2550g,Boy,0,1500,2550,38,995,0,booked,NVD,3,2,36,1
+29,28,B,2,1,1,Nil,Preterm Labour,0,LSCS,1500,Intact,1700g,Boy,0,193,29,28,B,2,1,1,Nil,Preterm Labour,0,LSCS,1500,Intact,1700g,Boy,0,1500,1700,28,0,0,booked,LSCS,2,1,29,1
+35,40,B,3,2,2,2 previous C/S,Nil,0,LSCS,1000,Intact,3100g,Boy,0,194,35,40,B,3,2,2,2 previous C/S,Nil,0,LSCS,1000,Intact,3100g,Boy,0,1000,3100,40,0,0,booked,LSCS,3,2,35,1
+18,39,B,1,0,0,Nil,Fetal Distress,0,LSCS,1200,Intact,3470g,Boy,0,195,18,39,B,1,0,0,Nil,Fetal Distress,0,LSCS,1200,Intact,3470g,Boy,0,1200,3470,39,0,0,booked,LSCS,1,0,18,1
+30,37,B,4,3,3,Nil,Cord Prolapse,0,LSCS,1000,Intact,3530g,Boy,0,196,30,37,B,4,3,3,Nil,Cord Prolapse,0,LSCS,1000,Intact,3530g,Boy,0,1000,3530,37,0,0,booked,LSCS,4,3,30,1
+23,39,B,2,1,1,Nil,Big Abdomen,6h 41min,NVD,500,Lacerations,4350g,Girl,0,197,23,39,B,2,1,1,Nil,Big Abdomen,6h 41min,NVD,500,Lacerations,4350g,Girl,0,500,4350,39,401,0,booked,NVD,2,1,23,1
+35,41,B,3,2,2,1 previous C/S,Fetal distress,0,LSCS,1100,Intact,2600g,Girl,0,198,35,41,B,3,2,2,1 previous C/S,Fetal distress,0,LSCS,1100,Intact,2600g,Girl,0,1100,2600,41,0,0,booked,LSCS,3,2,35,1
+27,36,B,3,2,2,Nil,Twin Gestation,0,LSCS,1000,Intact,2590g + 2340g,B + G,0,199,27,36,B,3,2,2,Nil,Twin Gestation,0,LSCS,1000,Intact,2590g + 2340g,B + G,0,1000,2590,36,0,0,booked,LSCS,3,2,27,1
+22,40,B,1,0,0,Nil,Nil,34h 52min,NVD,700,Episiotomy,3240g,Girl,0,200,22,40,B,1,0,0,Nil,Nil,34h 52min,NVD,700,Episiotomy,3240g,Girl,0,700,3240,40,2092,0,booked,NVD,1,0,22,1
+34,38,B,3,2,2,2 previous C/S,Nil,0,LSCS,2250,Intact,3000g,Girl,0,201,34,38,B,3,2,2,2 previous C/S,Nil,0,LSCS,2250,Intact,3000g,Girl,0,2250,3000,38,0,0,booked,LSCS,3,2,34,1
+40,40,B,7,6,1,Abortion,Nil,0,LSCS,3000,Intact,3280g,Girl,0,202,40,40,B,7,6,1,Abortion,Nil,0,LSCS,3000,Intact,3280g,Girl,0,3000,3280,40,0,0,booked,LSCS,7,6,40,1
+32,NSD,B,2,1,1,Nil,Nil,1h 30min,NVD,2500,First degree tear,3300g,Girl,0,203,32,NSD,B,2,1,1,Nil,Nil,1h 30min,NVD,2500,First degree tear,3300g,Girl,0,2500,3300,,90,0,booked,NVD,2,1,32,1
+34,34,B,5,2,2,2 previous miscarriges,Preterm Labour,0,LSCS,1500,Intact,2070g,Girl,0,204,34,34,B,5,2,2,2 previous miscarriges,Preterm Labour,0,LSCS,1500,Intact,2070g,Girl,0,1500,2070,34,0,0,booked,LSCS,5,2,34,1
+25,42,B,3,2,2,Previous Vacuum Extraction,Nil,0,LSCS,1200,Intact,3290g,Boy,0,205,25,42,B,3,2,2,Previous Vacuum Extraction,Nil,0,LSCS,1200,Intact,3290g,Boy,0,1200,3290,42,0,0,booked,LSCS,3,2,25,1
+16,41,B,1,0,0,Nil,Fetal distress,7h 50min,NVD,600,Skin snick,1850g,Boy,0,206,16,41,B,1,0,0,Nil,Fetal distress,7h 50min,NVD,600,Skin snick,1850g,Boy,0,600,1850,41,470,0,booked,NVD,1,0,16,1
+19,23,B,1,0,0,Nil,Abortion,0,LSCS,500,Intact,300g,Girl,Unknown,207,19,23,B,1,0,0,Nil,Abortion,0,LSCS,500,Intact,300g,Girl,Unknown,500,300,23,0,,booked,LSCS,1,0,19,1
+26,39,B,2,1,1,Nil,Draining clear liquor,9h 30min,NVD,560,Lacerations,3140g,Girl,1,208,26,39,B,2,1,1,Nil,Draining clear liquor,9h 30min,NVD,560,Lacerations,3140g,Girl,1,560,3140,39,570,1,booked,NVD,2,1,26,1
+38,37,B,5,4,2,1 Previous StillBirth,PIH,0,LSCS,1000,Intact,2830g,Boy,0,209,38,37,B,5,4,2,1 Previous StillBirth,PIH,0,LSCS,1000,Intact,2830g,Boy,0,1000,2830,37,0,0,booked,LSCS,5,4,38,1
+34,41,B,3,1,1,1 Previous miscarriage,Nil,16h 11min,NVD,800,Episiotomy,3540g,Boy,0,210,34,41,B,3,1,1,1 Previous miscarriage,Nil,16h 11min,NVD,800,Episiotomy,3540g,Boy,0,800,3540,41,971,0,booked,NVD,3,1,34,1
+40,41,B,3,2,2,Nil,MSL,0,LSCS,1300,Cervical tear,3360g,Girl,0,211,40,41,B,3,2,2,Nil,MSL,0,LSCS,1300,Cervical tear,3360g,Girl,0,1300,3360,41,0,0,booked,LSCS,3,2,40,1
+37,NSD,B,6,5,5,3 Previous PPH,Varicose,6h 10min,NVD,710,Skin snick,3500g,Boy,0,212,37,NSD,B,6,5,5,3 Previous PPH,Varicose,6h 10min,NVD,710,Skin snick,3500g,Boy,0,710,3500,,370,0,booked,NVD,6,5,37,1
+28,40,B,2,1,1,Nil,Nil,4h 50min,NVD,625,Lacerations,3000g,Girl,0,213,28,40,B,2,1,1,Nil,Nil,4h 50min,NVD,625,Lacerations,3000g,Girl,0,625,3000,40,290,0,booked,NVD,2,1,28,1
+34,40,B,4,2,2,2 previous miscarriges,PIH,7h 58min,NVD,650,Intact,3600g,Boy,0,214,34,40,B,4,2,2,2 previous miscarriges,PIH,7h 58min,NVD,650,Intact,3600g,Boy,0,650,3600,40,478,0,booked,NVD,4,2,34,1
+31,37,B,3,1,1,1 pevious miscarriage,Nil,8h 20min,NVD,650,Lacerations,3500g,Girl,1,215,31,37,B,3,1,1,1 pevious miscarriage,Nil,8h 20min,NVD,650,Lacerations,3500g,Girl,1,650,3500,37,500,1,booked,NVD,3,1,31,1
+34,40,B,3,2,2,Nil,Nil,12h 20min,NVD,550,Episiotomy,3150g,Girl,0,216,34,40,B,3,2,2,Nil,Nil,12h 20min,NVD,550,Episiotomy,3150g,Girl,0,550,3150,40,740,0,booked,NVD,3,2,34,1
+31,NSD,B,2,1,1,Post dates,Nil,8h 24min,NVD,915,First degree tear,3500g,Boy,1,217,31,NSD,B,2,1,1,Post dates,Nil,8h 24min,NVD,915,First degree tear,3500g,Boy,1,915,3500,,504,1,booked,NVD,2,1,31,1
+42,NSD,B,6,5,5,Nil,PIH,0,LSCS,1000,Intact,3450g,Girl,0,218,42,NSD,B,6,5,5,Nil,PIH,0,LSCS,1000,Intact,3450g,Girl,0,1000,3450,,0,0,booked,LSCS,6,5,42,1
+25,NSD,B,4,2,2,1 previous miscarriage,Nil,12h 5min,NVD,800,Episiotomy,3400g,Girl,1,219,25,NSD,B,4,2,2,1 previous miscarriage,Nil,12h 5min,NVD,800,Episiotomy,3400g,Girl,1,800,3400,,725,1,booked,NVD,4,2,25,1
+31,35,B,3,2,2,1 previous C/S,Nil,0,LSCS,1000,Intact,2680g,Boy,0,220,31,35,B,3,2,2,1 previous C/S,Nil,0,LSCS,1000,Intact,2680g,Boy,0,1000,2680,35,0,0,booked,LSCS,3,2,31,1
+26,43,B,1,0,0,Nil,Premature rupture of membranes,25h 24min,NVD,650,Episiotomy,3900g,Boy,0,221,26,43,B,1,0,0,Nil,Premature rupture of membranes,25h 24min,NVD,650,Episiotomy,3900g,Boy,0,650,3900,43,1524,0,booked,NVD,1,0,26,1
+38,38,B,3,2,2,2 previous C/S,Nil,0,LSCS,1200,Intact,3080g,Girl,0,222,38,38,B,3,2,2,2 previous C/S,Nil,0,LSCS,1200,Intact,3080g,Girl,0,1200,3080,38,0,0,booked,LSCS,3,2,38,1
+32,40,B,3,2,2,History of big babies,Big Abdomen,missing,NVD,750,Intact,missing,Boy,0,223,32,40,B,3,2,2,History of big babies,Big Abdomen,missing,NVD,750,Intact,missing,Boy,0,750,,40,,0,booked,NVD,3,2,32,1

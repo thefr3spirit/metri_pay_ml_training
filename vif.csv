@@ -1,0 +1,8 @@
+index,feature,VIF
+0,patient_id,2.8072818711942715
+1,duration_labour_min,1.8929534631481522
+2,hiv_status_num,1.239750184479566
+3,parity_num,2.3918937787881065
+4,booked_unbooked,1.1302135882114972
+5,delivery_method_clean_FORCEPS,1.0257372450012332
+6,delivery_method_clean_LSCS,2.192150146699679
